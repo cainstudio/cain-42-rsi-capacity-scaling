@@ -1,0 +1,8 @@
+{
+ "tool": "cainwitness",
+ "grade": "REAL",
+ "findings": 4,
+ "by_check": {
+  "rng_fabrication": 4
+ }
+}

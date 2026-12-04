@@ -1,0 +1,20 @@
+{
+ "schema":"cain42.rsi.cap2.prereg.v1",
+ "id":"CAP-2-CAPACITY-SCALING",
+ "question":"Does the capacity threshold scale with the number of distinct behaviours the loop must remember, and does a 512-slot memory remove the curation requirement at 160 behaviours?",
+ "design":"16 primitive permutations over Z/64 give 196 distinct two-step behaviours. The universe is 160; the base holds 12. Six generations propose 25 true new behaviours + 12 distractors each. Tasks are four chunks from the universe and are solved iff all four are in the library. Admission probe: 512 four-chunk tasks; add a proposal only if it raises covered slots by >=1.",
+ "capacities":[32,64,128,160,256,512],
+ "arms":["FROZEN","GROW","ADMIT","LRU","LFU"],
+ "runs":"6 capacities x 5 arms x 7 generations x 300 tasks x 2 seeds = 126,000 task-runs",
+ "hypotheses":{
+  "H1_admission_ceiling_at_universe":"ADMIT at 160 >= 0.95",
+  "H2_blind_growth_ceiling":"GROW at 256 >= 0.95",
+  "H3_curation_gap_at_universe":"ADMIT - GROW at 160 >= 0.20",
+  "H4_small_capacity_fails":"ADMIT at 64 <= 0.10",
+  "H5_frozen_stale":"FROZEN <= 0.02",
+  "H6_compression":"at 256, ADMIT items < GROW items and ADMIT >= 0.95",
+  "H7_replication":"both seeds agree on H1-H6"
+ },
+ "falsifiers":{"H1":"ADMIT160 < 0.95","H2":"GROW256 < 0.95","H3":"gap < 0.20","H4":"ADMIT64 > 0.10","H5":"FROZEN > 0.02","H6":"ADMIT items >= GROW items or ADMIT < 0.95","H7":"seed disagreement"},
+ "honesty":["Constructed substrate; capacity counted in items, not bytes or latency.","Membership is exact by design; this isolates capacity, not reasoning.","Study-signed; not OMEGA-sealed; 0 external review."]
+}

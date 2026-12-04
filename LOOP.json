@@ -1,0 +1,26 @@
+{
+ "schema": "cain42.proofloop.cap2.v1",
+ "steps": [
+  {
+   "stage": "DETECT",
+   "tool": "FALSEWORK",
+   "result": "FALSEWORK.json"
+  },
+  {
+   "stage": "PROVE",
+   "tool": "KEYSTONE witness",
+   "result": "WITNESS.txt"
+  },
+  {
+   "stage": "SIGN",
+   "tool": "Ed25519 + SHA-256",
+   "result": "manifest signed"
+  },
+  {
+   "stage": "EXPORT",
+   "tool": "verify_offline.py",
+   "result": "recomputes rates and re-runs witness"
+  }
+ ],
+ "verdict": "CAPACITY_SCALING_PARTIAL"
+}

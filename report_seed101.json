@@ -1,0 +1,102 @@
+{
+ "schema": "cain42.rsi.cap2.report.v1",
+ "seed": 101,
+ "seconds": 41.88,
+ "rows": 63000,
+ "rates": {
+  "32": {
+   "FROZEN": 0.0,
+   "GROW": 0.0,
+   "ADMIT": 0.0033,
+   "LRU": 0.0,
+   "LFU": 0.0
+  },
+  "64": {
+   "FROZEN": 0.0,
+   "GROW": 0.01,
+   "ADMIT": 0.0233,
+   "LRU": 0.0133,
+   "LFU": 0.0133
+  },
+  "128": {
+   "FROZEN": 0.0,
+   "GROW": 0.4333,
+   "ADMIT": 0.3767,
+   "LRU": 0.3667,
+   "LFU": 0.4267
+  },
+  "160": {
+   "FROZEN": 0.0,
+   "GROW": 0.88,
+   "ADMIT": 1.0,
+   "LRU": 0.8767,
+   "LFU": 0.8567
+  },
+  "256": {
+   "FROZEN": 0.0,
+   "GROW": 1.0,
+   "ADMIT": 1.0,
+   "LRU": 1.0,
+   "LFU": 1.0
+  },
+  "512": {
+   "FROZEN": 0.0,
+   "GROW": 1.0,
+   "ADMIT": 1.0,
+   "LRU": 1.0,
+   "LFU": 1.0
+  }
+ },
+ "items": {
+  "32": {
+   "FROZEN": 12.0,
+   "GROW": 32.0,
+   "ADMIT": 32.0,
+   "LRU": 32.0,
+   "LFU": 32.0
+  },
+  "64": {
+   "FROZEN": 12.0,
+   "GROW": 64.0,
+   "ADMIT": 64.0,
+   "LRU": 64.0,
+   "LFU": 64.0
+  },
+  "128": {
+   "FROZEN": 12.0,
+   "GROW": 128.0,
+   "ADMIT": 128.0,
+   "LRU": 128.0,
+   "LFU": 128.0
+  },
+  "160": {
+   "FROZEN": 12.0,
+   "GROW": 160.0,
+   "ADMIT": 160.0,
+   "LRU": 160.0,
+   "LFU": 160.0
+  },
+  "256": {
+   "FROZEN": 12.0,
+   "GROW": 191.0,
+   "ADMIT": 160.0,
+   "LRU": 193.0,
+   "LFU": 193.0
+  },
+  "512": {
+   "FROZEN": 12.0,
+   "GROW": 191.0,
+   "ADMIT": 160.0,
+   "LRU": 190.0,
+   "LFU": 190.0
+  }
+ },
+ "hypotheses": {
+  "H1_admission_ceiling_at_universe": true,
+  "H2_blind_growth_ceiling": true,
+  "H3_curation_gap_at_universe": false,
+  "H4_small_capacity_fails": true,
+  "H5_frozen_stale": true,
+  "H6_compression": true
+ }
+}

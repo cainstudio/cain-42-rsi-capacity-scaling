@@ -1,0 +1,17 @@
+{
+ "schema": "cain42.rsi.cap2.manifest.v1",
+ "study": "CAP-2-CAPACITY-SCALING",
+ "files": {
+  "preregistration.json": "4838f58c416e6cafd09e05eba8a42c83822dde91102bc52320a7e0e35b5c9e85",
+  "report_combined.json": "66775380ae3645190a8efe32cfec8bf2eee4742b13a2ed15836486190a965874",
+  "report_seed101.json": "bef7d4358cc54e5fc870393f301efbe15c733342d627c8319ac028b1592d45ba",
+  "report_seed202.json": "ae9535c2c6744f62a416198d47a5db9766e8e752b6afdeb83041d366e4514887",
+  "rows_seed101.jsonl": "29677fecf4af28bc31f0b1152d8a27b7f6c2aeb8e3ecb2834659543be45418fa",
+  "rows_seed202.jsonl": "a0256dd1109d8146313122999d2b4e71bfb7fe4f4e26758d7a226e6513a314b1",
+  "run.py": "7e953401956c2739be0621303102e470ae907ce1c4c524bd492b6119d53bfe92",
+  "witness.py": "5ccfdbee21ba0d663f2d49eb958121e8e6e7964758dfe7a024918b3dfba36d40",
+  "WITNESS.txt": "16752890f1793d61dfcde58f6779dca7ead5779edc0caef5f31a9f8942f8ee76",
+  "FALSEWORK.json": "7717381b57f093d5793f33d558cbf6866ba7a37ff9ea1de571afbc79ad242afd",
+  "LOOP.json": "5bad7e5567197eaa9a9e1dee6fdbd9c63a4e102812d038120ebcec1c4b422bbb"
+ }
+}

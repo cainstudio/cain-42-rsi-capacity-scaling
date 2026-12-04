@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.rsi.cap2.signature.v1",
+ "algorithm": "ed25519",
+ "merkle_root": "234d94c897fc3d53e3b6b9838eed161ac1fd2be5af865b13737501abd14e8041",
+ "signature_b64": "RX7zYl2SiTDnyOCT/2QORx37E9gQxJCGgOlxS5A+1hZSg1hyyygqjOT9xk0kQlP/Qnb5P4y4d7iqPZQdTJk9CQ=="
+}
